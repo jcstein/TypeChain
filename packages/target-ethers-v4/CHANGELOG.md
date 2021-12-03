@@ -1,5 +1,12 @@
 # @typechain/ethers-v4
 
+## 7.0.0
+
+### Patch Changes
+
+- Updated dependencies [156c744]
+  - typechain@6.1.0
+
 ## 6.0.0
 
 ### Patch Changes

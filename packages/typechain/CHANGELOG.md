@@ -1,5 +1,11 @@
 # typechain
 
+## 6.1.0
+
+### Minor Changes
+
+- 156c744: Given --help flag, `typechain` CLI now shows the usage guide.
+
 ## 6.0.5
 
 ### Patch Changes

@@ -1,5 +1,12 @@
 # @typechain/ethers-v5
 
+## 9.0.0
+
+### Patch Changes
+
+- Updated dependencies [156c744]
+  - typechain@6.1.0
+
 ## 8.0.5
 
 ### Patch Changes

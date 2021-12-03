@@ -1,5 +1,12 @@
 # @typechain/hardhat
 
+## 4.0.0
+
+### Patch Changes
+
+- Updated dependencies [156c744]
+  - typechain@6.1.0
+
 ## 3.0.0
 
 ### Major Changes

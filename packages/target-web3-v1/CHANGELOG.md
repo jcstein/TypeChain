@@ -1,5 +1,12 @@
 # @typechain/web3-v1
 
+## 5.0.0
+
+### Patch Changes
+
+- Updated dependencies [156c744]
+  - typechain@6.1.0
+
 ## 4.0.0
 
 ### Major Changes
